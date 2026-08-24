@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inside Design — Stories and Interviews</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ============ HEADER (Flexbox) ============ -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">Codblog</span>
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Solutions</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Company</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn btn-primary">Get started</button>
+          <img
+            class="avatar"
+            src="assets/images/avatar.jpg"
+            alt="User avatar"
+          />
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ HERO (Flexbox) ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Inside Design: Stories and interviews</h1>
+        <p>
+          Subscribe to learn about new product features, the latest in
+          technology, and updates.
+        </p>
+
+        <form class="subscribe-form">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            aria-label="Email address"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <main>
+      <!-- ============ RECENT POSTS (CSS Grid) ============ -->
+      <section class="section recent-posts">
+        <div class="container">
+          <h2 class="section-title">Recent blog posts</h2>
+
+          <div class="recent-grid">
+            <!-- Featured post -->
+            <article class="post post-featured">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-featured.jpg"
+                  alt="Conversations with London Makr and Co."
+                />
+              </a>
+              <p class="post-meta">Olivia Rhye • 20 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >Conversations with London Makr &amp; Co.
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                We sat down with London's fast-growing brand and product design
+                studio, Makr &amp; Co., to find out how they've used Untitled UI
+                to 2x their revenue.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Design</li>
+                <li class="tag">Research</li>
+                <li class="tag">Interviews</li>
+              </ul>
+            </article>
+
+            <!-- Side list of 3 smaller posts -->
+            <div class="recent-list">
+              <article class="post post-small">
+                <a href="#" class="post-image-link">
+                  <img
+                    src="assets/images/post-1.jpg"
+                    alt="A Relentless Pursuit of Perfection in Product Design"
+                  />
+                </a>
+                <div class="post-body">
+                  <p class="post-meta">Phoenix Baker • 19 Jan 2024</p>
+                  <h3 class="post-title">
+                    <a href="#"
+                      >A Relentless Pursuit of Perfection in Product Design</a
+                    >
+                  </h3>
+                  <p class="post-excerpt">
+                    "I began to notice that there was a sharp contrast between
+                    well-made...
+                  </p>
+                  <ul class="tag-list">
+                    <li class="tag">Design</li>
+                    <li class="tag">Research</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="post post-small">
+                <a href="#" class="post-image-link">
+                  <img
+                    src="assets/images/post-2.jpg"
+                    alt="How to Run a Successful Business With Your Partner"
+                  />
+                </a>
+                <div class="post-body">
+                  <p class="post-meta">Lana Steiner • 18 Jan 2024</p>
+                  <h3 class="post-title">
+                    <a href="#"
+                      >How to Run a Successful Business With Your Partner</a
+                    >
+                  </h3>
+                  <p class="post-excerpt">
+                    Starting a business with your spouse or significant other is
+                    an exciting but...
+                  </p>
+                  <ul class="tag-list">
+                    <li class="tag">Business</li>
+                    <li class="tag">Research</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="post post-small">
+                <a href="#" class="post-image-link">
+                  <img
+                    src="assets/images/post-3.jpg"
+                    alt="Why Food Matters, Disease Prevention and Treatment"
+                  />
+                </a>
+                <div class="post-body">
+                  <p class="post-meta">Lana Steiner • 18 Jan 2024</p>
+                  <h3 class="post-title">
+                    <a href="#"
+                      >Why Food Matters — Disease Prevention &amp; Treatment</a
+                    >
+                  </h3>
+                  <p class="post-excerpt">
+                    Eating more plants and less meat has been tied to a longer
+                    life and a...
+                  </p>
+                  <ul class="tag-list">
+                    <li class="tag">Health</li>
+                    <li class="tag">Research</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ALL BLOG POSTS (CSS Grid) ============ -->
+      <section class="section all-posts">
+        <div class="container">
+          <h2 class="section-title">All blog posts</h2>
+
+          <div class="posts-grid">
+            <article class="post">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-4.jpg"
+                  alt="A Continually Unfolding History, Hillview by Made by Hand"
+                />
+              </a>
+              <p class="post-meta">Alec Whitten • 17 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >A Continually Unfolding History — Hillview by Made by Hand
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                A single building occupies the hillside at Hillview, a historic
+                240-hectare former sheep farm on Tasmania's Bruny Island. The
+                much-lauded work of Made by...
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Design</li>
+                <li class="tag">Architecture</li>
+              </ul>
+            </article>
+
+            <article class="post">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-5.jpg"
+                  alt="Cognitive Dissonance Theory, Crash Course for UX Designers"
+                />
+              </a>
+              <p class="post-meta">Demi Wilkinson • 16 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >Cognitive Dissonance Theory — Crash Course for UX Designers
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                We all like to think of ourselves in certain ways. We consider
+                ourselves to be truthful, hard-working, health-conscious, and in
+                control. But our actions don't always...
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Product</li>
+                <li class="tag">Research</li>
+                <li class="tag">Frameworks</li>
+              </ul>
+            </article>
+
+            <article class="post">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-6.jpg"
+                  alt="How Remote Work Drastically Improved My Design Skills"
+                />
+              </a>
+              <p class="post-meta">Candice Wu • 15 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >How Remote Work Drastically Improved My Design Skills
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                Remote working might not only be feasible but beneficial.
+                Stanford University found that remote employees were 13% more
+                productive with, absolutely...
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Design</li>
+                <li class="tag">Research</li>
+              </ul>
+            </article>
+
+            <article class="post">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-7.jpg"
+                  alt="Exclusive Interview with Designer, Jasmin Chew"
+                />
+              </a>
+              <p class="post-meta">Natali Craig • 14 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >Exclusive Interview with Designer, Jasmin Chew
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                Jasmin Chew is a 23-year-old photographer and photo editor from
+                Toronto, Ontario. She has worked with Spotify, Nike, Chews,
+                Make, and Square, Mia de Silva...
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Design</li>
+                <li class="tag">Research</li>
+                <li class="tag">Interviews</li>
+              </ul>
+            </article>
+
+            <article class="post">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-8.jpg"
+                  alt="Improve Your UI Design Skills and Develop an Eye for Design"
+                />
+              </a>
+              <p class="post-meta">Drew Cano • 13 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >Improve Your UI Design Skills and Develop an "Eye" for Design
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                The design industry is constantly evolving, but good design is
+                timeless. Learn how to quickly develop an "eye" for UI design
+                and improve your design skills in...
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Design</li>
+                <li class="tag">Tools</li>
+                <li class="tag">Research</li>
+              </ul>
+            </article>
+
+            <article class="post">
+              <a href="#" class="post-image-link">
+                <img
+                  src="assets/images/post-9.jpg"
+                  alt="The Design Dilemma, Is UX Practice the Enemy of Creativity"
+                />
+              </a>
+              <p class="post-meta">Orlando Diggs • 12 Jan 2024</p>
+              <h3 class="post-title">
+                <a href="#"
+                  >The Design Dilemma: Is UX Practice the Enemy of Creativity
+                  <span class="arrow">↗</span></a
+                >
+              </h3>
+              <p class="post-excerpt">
+                Frankie Sullivan explores the 'Design Dilemma' — what happens
+                when best practice UX design clashes with creativity?
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Design</li>
+                <li class="tag">Theory</li>
+                <li class="tag">Research</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Pagination (Flexbox) -->
+          <nav class="pagination" aria-label="Blog pagination">
+            <a href="#" class="page-nav">← Previous</a>
+            <ul class="page-numbers">
+              <li><a href="#" class="active">1</a></li>
+              <li><a href="#">2</a></li>
+              <li><a href="#">3</a></li>
+              <li><span>...</span></li>
+              <li><a href="#">8</a></li>
+              <li><a href="#">9</a></li>
+              <li><a href="#">10</a></li>
+            </ul>
+            <a href="#" class="page-nav">Next →</a>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ NEWSLETTER CTA (Flexbox) ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <div class="newsletter-text">
+          <h2>Sign up to our newsletter</h2>
+          <p>
+            Stay up to date with the latest news, announcements, and articles.
+          </p>
+        </div>
+        <form class="subscribe-form">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            aria-label="Email address"
+            required
+          />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER (Flexbox + Grid) ============ -->
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark"></span>
+            <span class="logo-text">Codblog</span>
+          </a>
+          <p>
+            Design amazing digital experiences that create more happy in the
+            world.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#">Overview</a></li>
+              <li><a href="#">Features</a></li>
+              <li><a href="#">Solutions</a></li>
+              <li><a href="#">Tutorials</a></li>
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">Releases</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">News</a></li>
+              <li><a href="#">Media kit</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Newsletter</a></li>
+              <li><a href="#">Events</a></li>
+              <li><a href="#">Help centre</a></li>
+              <li><a href="#">Tutorials</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Social</h4>
+            <ul>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">LinkedIn</a></li>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">GitHub</a></li>
+              <li><a href="#">AngelList</a></li>
+              <li><a href="#">Dribbble</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Cookies</a></li>
+              <li><a href="#">Licenses</a></li>
+              <li><a href="#">Settings</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2077 Untitled UI. All rights reserved.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.89-6.39L6.49 22H3.38l7.24-8.28L2.8 2h6.4l4.42 5.84L18.9 2Zm-1.1 17.9h1.73L8.28 3.98H6.42L17.8 19.9Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M5.2 3.5A2.2 2.2 0 1 1 5.2 7.9a2.2 2.2 0 0 1 0-4.4ZM3.3 9.5h3.8V21H3.3V9.5ZM9.5 9.5h3.6v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.8 0 4.5 2.5 4.5 5.8V21h-3.8v-5.3c0-1.3 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V21H9.5V9.5Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.5V13h2.8v8h3.2Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-4.8 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.7-2.3 4.5-4.5 4.8.4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M15.8 3h3c.2 1.5 1.1 2.8 2.5 3.6v3a8.2 8.2 0 0 1-2.5-1V15a6 6 0 1 1-6-6c.4 0 .8 0 1.2.1v3.1a3 3 0 1 0 1.8 2.8V3Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+          <a href="#" aria-label="Dribbble">
+            <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
+              <path
+                d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm6.9 8.7a15.6 15.6 0 0 0-4.4-.1 30 30 0 0 0-.8-1.8 15.5 15.5 0 0 0 3.4-2.7 7.2 7.2 0 0 1 1.8 4.6ZM15.8 5.7a13.6 13.6 0 0 1-3 2.4 49 49 0 0 0-2.8-4.1 7.6 7.6 0 0 1 5.8 1.7ZM8.3 4.6a45 45 0 0 1 2.8 4.1 28.5 28.5 0 0 1-7.1 1 7.6 7.6 0 0 1 4.3-5.1ZM3.8 12.1v-.3a28.7 28.7 0 0 0 8.1-1.1l.7 1.5c-4.2 1.3-6.3 4.4-6.3 4.4a7.5 7.5 0 0 1-2.5-4.5Zm4.1 5.8s1.8-2.7 5.4-3.9c.2 0 .4-.1.6-.1a31 31 0 0 1 1 4.4 7.5 7.5 0 0 1-7-.4Zm8.8-.5a33.4 33.4 0 0 0-.9-4.1 13.4 13.4 0 0 1 3.2.2 7.5 7.5 0 0 1-2.3 3.9Z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
