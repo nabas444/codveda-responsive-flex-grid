@@ -4,20 +4,6 @@
 Drop your image files into `assets/images/` using these exact filenames
 (or edit the `src` paths in `index.html` if you'd rather use your own names):
 
-| Filename              | Used for                                              |
-|------------------------|--------------------------------------------------------|
-| avatar.jpg             | Header user avatar (small, square)                     |
-| post-featured.jpg      | Large featured post — "Conversations with London Makr" |
-| post-1.jpg             | "A Relentless Pursuit of Perfection..."                 |
-| post-2.jpg            | "How to Run a Successful Business..."                   |
-| post-3.jpg             | "Why Food Matters..."                                    |
-| post-4.jpg             | "A Continually Unfolding History..."                     |
-| post-5.jpg             | "Cognitive Dissonance Theory..."                         |
-| post-6.jpg             | "How Remote Work Drastically Improved..."                |
-| post-7.jpg             | "Exclusive Interview with Designer, Jasmin Chew"         |
-| post-8.jpg             | "Improve Your UI Design Skills..."                       |
-| post-9.jpg             | "The Design Dilemma..."                                  |
-
 Recomm ended sizes: featured image ~ 900x650px, small square thumbnails ~300x300px,
 grid post images ~ 600x450px. The CSS uses `aspect-ratio` + `object-fit: cover`,
 so any image will crop cleanly regardless of exact size.
