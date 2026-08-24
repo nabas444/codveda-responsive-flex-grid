@@ -1,13 +1,5 @@
 # Blog Page — Responsive Layout (Flexbox + Grid)
 
-## How to add your images
-Drop your image files into `assets/images/` using these exact filenames
-(or edit the `src` paths in `index.html` if you'd rather use your own names):
-
-Recomm ended sizes: featured image ~ 900x650px, small square thumbnails ~300x300px,
-grid post images ~ 600x450px. The CSS uses `aspect-ratio` + `object-fit: cover`,
-so any image will crop cleanly regardless of exact size.
-
 ## Project structure
 ```
 blog-project/
